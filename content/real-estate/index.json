@@ -1,0 +1,136 @@
+{
+  "title": "Real Estate - Investment Opportunities in Cape Verde",
+  "description": "Premium real estate investments on Boa Vista Island, Cape Verde - Your gateway to paradise property ownership",
+  "hero": {
+    "heading": "Invest in Paradise",
+    "subheading": "Exclusive real estate opportunities on the stunning island of Boa Vista, Cape Verde"
+  },
+  "investment_opportunities": [
+    {
+      "id": "residential",
+      "title": "Residential Properties",
+      "description": "Luxury homes and apartments in prime locations",
+      "property_types": [
+        {
+          "name": "Oceanfront Villas",
+          "description": "Exclusive villas with direct beach access and panoramic ocean views",
+          "price_range": "From €500,000",
+          "location": "Santa Monica Beach",
+          "features": ["Private pools", "Gardens", "Modern amenities", "Security systems"],
+          "image": "/images/oceanfront-villa-real-estate.jpg"
+        },
+        {
+          "name": "Apartment Complexes",
+          "description": "Modern apartment developments with shared facilities",
+          "price_range": "From €150,000",
+          "location": "Sal Rei Town Center",
+          "features": ["Swimming pools", "Gym", "Concierge", "Parking"],
+          "image": "/images/apartment-complex.jpg"
+        }
+      ]
+    },
+    {
+      "id": "commercial",
+      "title": "Commercial Properties",
+      "description": "Business opportunities in growing tourism sector",
+      "property_types": [
+        {
+          "name": "Hotel Properties",
+          "description": "Established hotels and resort properties ready for operation",
+          "price_range": "From €1,000,000",
+          "location": "Tourist Areas",
+          "features": ["Operating licenses", "Existing clientele", "Management systems"],
+          "image": "/images/hotel-property.jpg"
+        },
+        {
+          "name": "Restaurant Spaces",
+          "description": "Prime locations for hospitality businesses",
+          "price_range": "From €75,000",
+          "location": "Tourist Hotspots",
+          "features": ["Kitchen equipment", "Licensing", "Established location"],
+          "image": "/images/restaurant-space.jpg"
+        }
+      ]
+    },
+    {
+      "id": "land",
+      "title": "Land Investments",
+      "description": "Development opportunities on beautiful plots",
+      "property_types": [
+        {
+          "name": "Beachfront Plots",
+          "description": "Prime oceanfront land for custom development",
+          "price_range": "From €200,000",
+          "location": "Coastal Areas",
+          "features": ["Development rights", "Utilities access", "Scenic views"],
+          "image": "/images/beachfront-plot.jpg"
+        },
+        {
+          "name": "Inland Development Sites",
+          "description": "Large plots for residential or commercial development",
+          "price_range": "From €50,000",
+          "location": "Strategic Locations",
+          "features": ["Infrastructure access", "Development flexibility", "Growth potential"],
+          "image": "/images/inland-development.jpg"
+        }
+      ]
+    }
+  ],
+  "benefits": {
+    "title": "Why Invest in Cape Verde?",
+    "items": [
+      {
+        "title": "Growing Tourism Market",
+        "description": "Cape Verde's tourism industry is expanding rapidly with increasing visitor numbers"
+      },
+      {
+        "title": "Government Incentives",
+        "description": "Attractive investment programs and tax benefits for foreign investors"
+      },
+      {
+        "title": "Currency Stability",
+        "description": "Euro-based economy providing stability for international investors"
+      },
+      {
+        "title": "Quality of Life",
+        "description": "Beautiful climate, friendly people, and peaceful environment"
+      }
+    ]
+  },
+  "process": {
+    "title": "Investment Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Discuss your investment goals and preferences with our experts"
+      },
+      {
+        "step": 2,
+        "title": "Property Search",
+        "description": "We identify suitable properties matching your criteria"
+      },
+      {
+        "step": 3,
+        "title": "Due Diligence",
+        "description": "Thorough investigation of legal and technical aspects"
+      },
+      {
+        "step": 4,
+        "title": "Purchase Process",
+        "description": "Assistance with legal procedures and documentation"
+      },
+      {
+        "step": 5,
+        "title": "Property Management",
+        "description": "Ongoing management and rental services available"
+      }
+    ]
+  },
+  "contact_cta": {
+    "heading": "Start Your Investment Journey",
+    "description": "Contact our real estate specialists to explore opportunities",
+    "cta_text": "Schedule Consultation",
+    "cta_link": "/contact"
+  }
+}

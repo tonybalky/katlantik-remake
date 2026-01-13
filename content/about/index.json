@@ -1,0 +1,114 @@
+{
+  "title": "About Katlantik - Your Cape Verde Experts",
+  "description": "Learn about our company, mission, and commitment to providing exceptional experiences in Cape Verde",
+  "hero": {
+    "heading": "Our Story",
+    "subheading": "Connecting travelers with the authentic beauty of Cape Verde since 2008"
+  },
+  "company_overview": {
+    "mission": "To provide authentic, sustainable, and memorable experiences that showcase the natural beauty and culture of Cape Verde while supporting local communities.",
+    "vision": "To be the premier destination services provider in Cape Verde, known for exceptional service, environmental responsibility, and community engagement.",
+    "values": [
+      {
+        "title": "Authenticity",
+        "description": "We offer genuine experiences that connect visitors with local culture and traditions"
+      },
+      {
+        "title": "Sustainability",
+        "description": "We operate with environmental consciousness and support conservation efforts"
+      },
+      {
+        "title": "Excellence",
+        "description": "We maintain the highest standards in service delivery and customer satisfaction"
+      },
+      {
+        "title": "Community",
+        "description": "We work closely with local communities to ensure mutual benefits"
+      }
+    ]
+  },
+  "history": {
+    "title": "Our Journey",
+    "milestones": [
+      {
+        "year": "2008",
+        "event": "Company founded by Fabien Marta with focus on local excursions"
+      },
+      {
+        "year": "2012",
+        "event": "Expanded to include vacation rentals and property management"
+      },
+      {
+        "year": "2015",
+        "event": "Launched real estate division focusing on sustainable developments"
+      },
+      {
+        "year": "2018",
+        "event": "Achieved certification for sustainable tourism practices"
+      },
+      {
+        "year": "2020",
+        "event": "Implemented enhanced health and safety protocols"
+      },
+      {
+        "year": "Present",
+        "event": "Leading provider of integrated services in Cape Verde tourism"
+      }
+    ]
+  },
+  "team": {
+    "title": "Meet Our Team",
+    "members": [
+      {
+        "name": "Fabien Marta",
+        "position": "Founder & CEO",
+        "bio": "Local expert with over 15 years of experience in Cape Verde tourism and real estate development."
+      },
+      {
+        "name": "Maria Santos",
+        "position": "Operations Manager",
+        "bio": "Cape Verdean native with extensive experience in hospitality and customer service."
+      },
+      {
+        "name": "Carlos Mendes",
+        "position": "Excursions Director",
+        "bio": "Certified guide with deep knowledge of local geography, history, and marine life."
+      }
+    ]
+  },
+  "community_impact": {
+    "title": "Our Impact",
+    "initiatives": [
+      {
+        "title": "Sea Turtle Conservation",
+        "description": "Active participation in monitoring and protecting nesting sites"
+      },
+      {
+        "title": "Local Employment",
+        "description": "Providing jobs and training opportunities for residents"
+      },
+      {
+        "title": "Cultural Preservation",
+        "description": "Supporting traditional crafts and cultural events"
+      },
+      {
+        "title": "Environmental Protection",
+        "description": "Promoting responsible tourism practices and waste reduction"
+      }
+    ]
+  },
+  "certifications": {
+    "title": "Certifications & Partnerships",
+    "items": [
+      "Sustainable Tourism Certification",
+      "Cape Verde Tourism Board Member",
+      "International Ecotourism Society Affiliate"
+    ]
+  },
+  "cta": {
+    "heading": "Experience Cape Verde with Experts",
+    "description": "Join us for an authentic journey through the beauty of Cape Verde",
+    "cta_text": "Explore Our Services",
+    "cta_link": "/excursions"
+  }
+}

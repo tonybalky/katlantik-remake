@@ -1,0 +1,124 @@
+{
+  "title": "Rentals & Accommodations - Katlantik",
+  "description": "Premium vacation rentals including apartments, villas, and unique properties on Boa Vista Island",
+  "hero": {
+    "heading": "Luxury Stays in Paradise",
+    "subheading": "Choose from our carefully selected accommodations for your perfect Cape Verde getaway"
+  },
+  "property_types": [
+    {
+      "id": "apartments",
+      "title": "Luxury Apartments",
+      "description": "Modern, comfortable apartments with stunning views and premium amenities",
+      "properties": [
+        {
+          "name": "Ocean View Apartment",
+          "location": "Santa Monica",
+          "bedrooms": 2,
+          "bathrooms": 2,
+          "capacity": 4,
+          "amenities": ["Sea view", "Private terrace", "Fully equipped kitchen", "AC", "WiFi"],
+          "price": "Available on request",
+          "image": "/images/ocean-view-apartment.jpg",
+          "features": ["Direct beach access", "Pool", "Parking"]
+        },
+        {
+          "name": "Desert Oasis Apartment",
+          "location": "Sal Rei",
+          "bedrooms": 1,
+          "bathrooms": 1,
+          "capacity": 2,
+          "amenities": ["Traditional architecture", "Courtyard", "Kitchenette", "AC", "WiFi"],
+          "price": "Available on request",
+          "image": "/images/desert-oasis-apartment.jpg",
+          "features": ["Quiet location", "Garden", "Parking"]
+        }
+      ]
+    },
+    {
+      "id": "villas",
+      "title": "Exclusive Villas",
+      "description": "Private villas offering ultimate comfort and privacy for families and groups",
+      "properties": [
+        {
+          "name": "Beachfront Villa",
+          "location": "Santa Monica",
+          "bedrooms": 4,
+          "bathrooms": 4,
+          "capacity": 8,
+          "amenities": ["Private beach access", "Infinity pool", "Chef's kitchen", "Multiple terraces", "AC", "WiFi"],
+          "price": "Available on request",
+          "image": "/images/beachfront-villa.jpg",
+          "features": ["Personal chef available", "Housekeeping", "Concierge service"]
+        },
+        {
+          "name": "Desert Luxury Villa",
+          "location": "Vila do Maio",
+          "bedrooms": 3,
+          "bathrooms": 3,
+          "capacity": 6,
+          "amenities": ["Panoramic views", "Private pool", "Outdoor kitchen", "AC", "WiFi"],
+          "price": "Available on request",
+          "image": "/images/desert-luxury-villa.jpg",
+          "features": ["BBQ area", "Lounge areas", "Stargazing deck"]
+        }
+      ]
+    },
+    {
+      "id": "unique-properties",
+      "title": "Unique Properties",
+      "description": "Special accommodations with character and authentic Cape Verdean charm",
+      "properties": [
+        {
+          "name": "Ca Madeira Deluxe",
+          "location": "Santa Monica",
+          "bedrooms": 2,
+          "bathrooms": 2,
+          "capacity": 4,
+          "amenities": ["Traditional design", "Wooden architecture", "Terrace", "Kitchen", "AC", "WiFi"],
+          "price": "Available on request",
+          "image": "/images/ca-madeira-deluxe.jpg",
+          "features": ["Authentic experience", "Local materials", "Cultural immersion"]
+        },
+        {
+          "name": "Ca Jinni",
+          "location": "Santa Monica",
+          "bedrooms": 1,
+          "bathrooms": 1,
+          "capacity": 2,
+          "amenities": ["Intimate setting", "Garden view", "Compact kitchen", "AC", "WiFi"],
+          "price": "Available on request",
+          "image": "/images/ca-jinni.jpg",
+          "features": ["Peaceful location", "Garden access", "Cozy atmosphere"]
+        }
+      ]
+    }
+  ],
+  "services": {
+    "title": "Premium Services",
+    "items": [
+      {
+        "name": "Concierge Service",
+        "description": "Personalized recommendations and arrangements for activities, dining, and transportation"
+      },
+      {
+        "name": "Airport Transfer",
+        "description": "Comfortable transfers between the airport and your accommodation"
+      },
+      {
+        "name": "Car Rental",
+        "description": "Explore the island at your own pace with our reliable vehicles"
+      },
+      {
+        "name": "Cook Service",
+        "description": "Authentic Cape Verdean cuisine prepared by local chefs"
+      }
+    ]
+  },
+  "booking_info": {
+    "heading": "Reserve Your Stay",
+    "description": "Contact us to check availability and book your perfect accommodation",
+    "cta_text": "Check Availability",
+    "cta_link": "/contact"
+  }
+}

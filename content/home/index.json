@@ -1,0 +1,58 @@
+{
+  "title": "Katlantik - Cape Verde Travel Experiences",
+  "description": "Discover unforgettable excursions, premium rentals, and real estate opportunities on Boa Vista Island, Cape Verde",
+  "hero": {
+    "heading": "Experience Paradise on Boa Vista Island",
+    "subheading": "Premium excursions, luxury rentals, and exclusive real estate opportunities in Cape Verde",
+    "cta_primary": {
+      "text": "Explore Excursions",
+      "link": "/excursions"
+    },
+    "cta_secondary": {
+      "text": "View Properties",
+      "link": "/real-estate"
+    }
+  },
+  "featured_sections": [
+    {
+      "title": "Unforgettable Excursions",
+      "description": "From buggy adventures to boat tours, explore the stunning landscapes and marine life of Boa Vista",
+      "icon": "island",
+      "link": "/excursions"
+    },
+    {
+      "title": "Luxury Rentals",
+      "description": "Premium accommodations including apartments, villas, and unique properties for your stay",
+      "icon": "home",
+      "link": "/rentals"
+    },
+    {
+      "title": "Real Estate Opportunities",
+      "description": "Invest in paradise with our exclusive selection of properties for sale",
+      "icon": "building",
+      "link": "/real-estate"
+    }
+  ],
+  "about_intro": {
+    "heading": "Your Gateway to Cape Verde",
+    "description": "With years of local expertise, we offer authentic experiences and premium services tailored to your desires"
+  },
+  "testimonials": [
+    {
+      "quote": "An unforgettable experience exploring the beauty of Boa Vista with knowledgeable guides",
+      "author": "Sarah Johnson",
+      "role": "Traveler"
+    },
+    {
+      "quote": "Exceptional service and attention to detail in every aspect of our stay",
+      "author": "Michael Chen",
+      "role": "Guest"
+    }
+  ],
+  "contact_cta": {
+    "heading": "Ready for Your Cape Verde Adventure?",
+    "description": "Contact us today to plan your perfect getaway or inquire about investment opportunities",
+    "cta_text": "Get in Touch",
+    "cta_link": "/contact"
+  }
+}

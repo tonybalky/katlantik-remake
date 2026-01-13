@@ -1,0 +1,125 @@
+{
+  "title": "Excursions & Tours - Katlantik",
+  "description": "Discover unforgettable adventures on Boa Vista Island with our premium excursions and tours",
+  "hero": {
+    "heading": "Adventure Awaits on Boa Vista",
+    "subheading": "Explore the stunning landscapes, marine life, and cultural experiences of Cape Verde"
+  },
+  "categories": [
+    {
+      "id": "land-excursions",
+      "title": "Land Adventures",
+      "description": "Explore the island's diverse terrain with our guided tours",
+      "activities": [
+        {
+          "name": "Buggy Tours",
+          "description": "Thrilling off-road adventures through desert landscapes and coastal areas",
+          "duration": "Half or Full Day",
+          "price": "Available on request",
+          "image": "/images/buggy-tour.jpg",
+          "features": ["Professional guide", "Safety equipment", "Drinks included"]
+        },
+        {
+          "name": "4x4 Excursions",
+          "description": "Comfortable exploration of remote areas and hidden gems",
+          "duration": "Half or Full Day",
+          "price": "Available on request",
+          "image": "/images/4x4-excursion.jpg",
+          "features": ["Air-conditioned vehicle", "Expert driver", "Scenic stops"]
+        },
+        {
+          "name": "Quad Bike Adventures",
+          "description": "Exciting rides through dunes and trails for thrill-seekers",
+          "duration": "2-4 hours",
+          "price": "Available on request",
+          "image": "/images/quad-bike.jpg",
+          "features": ["All safety gear", "Training provided", "Guided routes"]
+        },
+        {
+          "name": "Hiking & Nature Walks",
+          "description": "Discover the island's flora, fauna, and geological formations",
+          "duration": "2-3 hours",
+          "price": "Available on request",
+          "image": "/images/hiking-tour.jpg",
+          "features": ["Naturalist guide", "Educational", "Photography stops"]
+        }
+      ]
+    },
+    {
+      "id": "water-activities",
+      "title": "Water Activities",
+      "description": "Experience the crystal-clear waters and marine life around the island",
+      "activities": [
+        {
+          "name": "Snorkeling Tours",
+          "description": "Discover vibrant coral reefs and tropical fish in pristine waters",
+          "duration": "2 hours",
+          "price": "Available on request",
+          "image": "/images/snorkeling.jpg",
+          "features": ["Equipment provided", "Beginner friendly", "Small groups"]
+        },
+        {
+          "name": "Boat Tours",
+          "description": "Explore secluded beaches and coves accessible only by water",
+          "duration": "Half Day",
+          "price": "Available on request",
+          "image": "/images/boat-tour.jpg",
+          "features": ["BBQ lunch", "Swimming stops", "Marine wildlife spotting"]
+        },
+        {
+          "name": "Kayak Rentals",
+          "description": "Paddle through calm lagoons and along scenic coastlines",
+          "duration": "Flexible",
+          "price": "Available on request",
+          "image": "/images/kayaking.jpg",
+          "features": ["Single or double kayaks", "Life jackets", "Paddles included"]
+        },
+        {
+          "name": "Fishing Trips",
+          "description": "Join local fishermen for traditional fishing experiences",
+          "duration": "Half Day",
+          "price": "Available on request",
+          "image": "/images/fishing-trip.jpg",
+          "features": ["Equipment provided", "Local expertise", "Catch and release"]
+        }
+      ]
+    },
+    {
+      "id": "wildlife-experiences",
+      "title": "Wildlife Encounters",
+      "description": "Unique opportunities to observe Cape Verde's distinctive fauna",
+      "activities": [
+        {
+          "name": "Turtle Watching",
+          "description": "Witness sea turtles nesting and hatching on protected beaches",
+          "duration": "Evening tour",
+          "price": "Available on request",
+          "image": "/images/turtle-watching.jpg",
+          "features": ["Conservation focused", "Expert guide", "Night vision equipment"]
+        },
+        {
+          "name": "Whale Watching",
+          "description": "Spot humpback whales during migration season (July-September)",
+          "duration": "3-4 hours",
+          "price": "Available on request",
+          "image": "/images/whale-watching.jpg",
+          "features": ["High probability sightings", "Professional guide", "Photography tips"]
+        },
+        {
+          "name": "Horseback Riding",
+          "description": "Ride along beaches and through desert landscapes",
+          "duration": "1-2 hours",
+          "price": "Available on request",
+          "image": "/images/horseback-riding.jpg",
+          "features": ["All skill levels", "Safety equipment", "Scenic routes"]
+        }
+      ]
+    }
+  ],
+  "booking_info": {
+    "heading": "Book Your Adventure",
+    "description": "Contact us to reserve your spot on these exclusive excursions",
+    "cta_text": "Request Booking",
+    "cta_link": "/contact"
+  }
+}
